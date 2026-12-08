@@ -1,4 +1,4 @@
-from openai import OpenAI, OpenAIError
+﻿from openai import OpenAI, OpenAIError
 
 # This sets the AI provider and model.
 AI_PROVIDER = "groq"
@@ -6,7 +6,7 @@ AI_PROVIDER = "groq"
 AI_SETTINGS = {
     "groq": {
         "base_url": "https://api.groq.com/openai/v1",
-        "model": "llama-3.3-70b-versatile"
+        "model": "openai/gpt-oss-120b"
     },
     "openai": {
         "base_url": None,
